@@ -152,4 +152,5 @@
 
 6.5. Удаление связи уровня и группы:
 Для удаления связи уровня и группы заполните все поля под заголовком "Delete connection" и нажмите на кнопку "DELETE".
-![Uploading 6_5.png…]()
+![6_5](https://github.com/RomanfomicU/CarSharing/assets/154666434/e6a43f38-c24e-4dcf-b61c-90b867c24bd2)
+
